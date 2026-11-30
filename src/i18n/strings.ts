@@ -46,8 +46,9 @@ export const strings = {
       items: [
         { t: 'Landing page', price: 'RD$ 15,000', d: 'Una página enfocada en convertir visitas en clientes, con botón directo a WhatsApp.' },
         { t: 'Sitio de varias páginas', price: 'RD$ 25,000', d: 'Páginas por servicio, formulario de cotización y SEO básico para aparecer en Google.' },
+        { t: 'Bot de WhatsApp con IA', price: 'RD$ 9,900', d: 'Instalación del plan Estándar, más RD$ 5,900 al mes con servidores, IA y mantenimiento. ITBIS incluido. El uso de WhatsApp (Meta) se paga aparte y las primeras 1,000 respuestas del mes son gratis.' },
       ],
-      note: 'Precios sin ITBIS. El dominio y el hosting se pagan aparte. El precio final depende de lo que necesite tu negocio y te lo doy en una cotización clara antes de empezar.',
+      note: 'Precios de páginas web sin ITBIS; el bot de WhatsApp ya incluye ITBIS. El dominio y el hosting se pagan aparte. El precio final depende de lo que necesite tu negocio y te lo doy en una cotización clara antes de empezar.',
       cta: 'Pide tu cotización',
     },
     projects: {
@@ -204,8 +205,9 @@ export const strings = {
       items: [
         { t: 'Landing page', price: 'RD$ 15,000', d: 'A single page built to turn visitors into clients, with a direct WhatsApp button.' },
         { t: 'Multi-page website', price: 'RD$ 25,000', d: 'A page per service, a quote form and basic SEO to show up on Google.' },
+        { t: 'AI WhatsApp bot', price: 'RD$ 9,900', d: 'Standard plan setup, plus RD$ 5,900 a month for servers, AI and maintenance. ITBIS included. WhatsApp (Meta) usage is paid separately, and the first 1,000 replies each month are free.' },
       ],
-      note: 'Prices exclude ITBIS (sales tax). Domain and hosting are paid separately. The final price depends on what your business needs, and you get a clear quote before we start.',
+      note: 'Website prices exclude ITBIS (sales tax); the WhatsApp bot already includes it. Domain and hosting are paid separately. The final price depends on what your business needs, and you get a clear quote before we start.',
       cta: 'Get your quote',
     },
     projects: {
